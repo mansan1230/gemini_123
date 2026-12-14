@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-13 10:24",
+  "update_time": "2026-12-14 11:08",
   "crypto_fng": {
-    "value": "7",
+    "value": "6",
     "value_classification": "Extreme Fear",
-    "timestamp": "1797120000",
-    "time_until_update": "48917"
+    "timestamp": "1797206400",
+    "time_until_update": "46295"
   },
   "data": {
     "indices": [
@@ -26,52 +26,52 @@
       },
       {
         "name": "🇭🇰 恒生指數",
-        "price": 22227.41,
-        "change": -197.02,
-        "percent": -0.88,
-        "rsi": "47.0",
+        "price": 22332.37,
+        "change": 104.96,
+        "percent": 0.47,
+        "rsi": "52.2",
         "trend": "📉 空頭"
       },
       {
         "name": "🇯🇵 日經 225",
-        "price": 57564.61,
-        "change": -2249.43,
-        "percent": -3.76,
-        "rsi": "54.0",
+        "price": 58683.56,
+        "change": 1118.95,
+        "percent": 1.94,
+        "rsi": "50.1",
         "trend": "📉 空頭"
       },
       {
         "name": "🇪🇺 德國 DAX",
-        "price": 25315.6,
-        "change": -289.45,
-        "percent": -1.13,
-        "rsi": "49.6",
+        "price": 25311.15,
+        "change": -4.45,
+        "percent": -0.02,
+        "rsi": "55.4",
         "trend": "📉 空頭"
       }
     ],
     "crypto": [
       {
         "name": "🟠 Bitcoin",
-        "price": 47908.37,
-        "change": 306.31,
-        "percent": 0.64,
-        "rsi": "29.4",
+        "price": 46980.73,
+        "change": -605.04,
+        "percent": -1.27,
+        "rsi": "28.5",
         "trend": "📉 空頭"
       },
       {
         "name": "🔵 Ethereum",
-        "price": 1479.84,
-        "change": 22.13,
-        "percent": 1.52,
-        "rsi": "36.5",
+        "price": 1458.04,
+        "change": -11.49,
+        "percent": -0.78,
+        "rsi": "33.9",
         "trend": "📉 空頭"
       },
       {
         "name": "☀️ Solana",
-        "price": 57.77,
-        "change": 0.68,
-        "percent": 1.19,
-        "rsi": "29.4",
+        "price": 57.35,
+        "change": -0.12,
+        "percent": -0.22,
+        "rsi": "26.1",
         "trend": "📉 空頭"
       }
     ],
@@ -112,36 +112,36 @@
     "futures": [
       {
         "name": "📈 標普期貨",
-        "price": 7068.75,
-        "change": 15.75,
-        "percent": 0.22,
-        "rsi": "56.4",
+        "price": 7146.0,
+        "change": 77.25,
+        "percent": 1.09,
+        "rsi": "43.2",
         "trend": "-"
       },
       {
         "name": "💻 納指期貨",
-        "price": 26322.5,
-        "change": 307.5,
-        "percent": 1.18,
-        "rsi": "58.6",
+        "price": 26303.75,
+        "change": -18.75,
+        "percent": -0.07,
+        "rsi": "45.3",
         "trend": "-"
       },
       {
         "name": "🛑 道指期貨",
-        "price": 49032.0,
-        "change": -152.0,
-        "percent": -0.31,
-        "rsi": "56.8",
+        "price": 49574.0,
+        "change": 542.0,
+        "percent": 1.11,
+        "rsi": "49.0",
         "trend": "-"
       }
     ],
     "macro": [
       {
         "name": "😰 恐慌指數 (VIX)",
-        "price": 23.25,
-        "change": -2.98,
-        "percent": -11.36,
-        "rsi": "44.0",
+        "price": 23.71,
+        "change": 0.46,
+        "percent": 1.98,
+        "rsi": "45.3",
         "trend": "-"
       },
       {
@@ -154,44 +154,44 @@
       },
       {
         "name": "💵 美元指數",
-        "price": 105.51,
-        "change": -0.16,
-        "percent": -0.15,
-        "rsi": "69.8",
+        "price": 105.73,
+        "change": 0.22,
+        "percent": 0.21,
+        "rsi": "67.6",
         "trend": "📈 多頭"
       },
       {
         "name": "💴 USD/JPY",
-        "price": 161.56,
-        "change": 0.47,
-        "percent": 0.29,
-        "rsi": "81.3",
+        "price": 161.96,
+        "change": 0.4,
+        "percent": 0.25,
+        "rsi": "82.7",
         "trend": "-"
       }
     ],
     "commodities": [
       {
         "name": "🥇 黃金",
-        "price": 3743.7,
-        "change": -2.1,
-        "percent": -0.06,
-        "rsi": "67.5",
+        "price": 3702.1,
+        "change": -41.6,
+        "percent": -1.11,
+        "rsi": "54.5",
         "trend": "-"
       },
       {
         "name": "🛢️ 原油 (WTI)",
-        "price": 77.2,
-        "change": -4.71,
-        "percent": -5.75,
-        "rsi": "36.1",
+        "price": 78.22,
+        "change": 1.02,
+        "percent": 1.32,
+        "rsi": "45.5",
         "trend": "-"
       },
       {
         "name": "🏭 銅",
-        "price": 5.46,
-        "change": -0.01,
-        "percent": -0.2,
-        "rsi": "49.5",
+        "price": 5.37,
+        "change": -0.02,
+        "percent": -0.35,
+        "rsi": "38.9",
         "trend": "-"
       },
       {
