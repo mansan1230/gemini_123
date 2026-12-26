@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-25 03:32",
+  "update_time": "2026-12-26 03:30",
   "crypto_fng": {
     "value": "15",
     "value_classification": "Extreme Fear",
-    "timestamp": "1798156800",
-    "time_until_update": "73629"
+    "timestamp": "1798243200",
+    "time_until_update": "73767"
   },
   "data": {
     "indices": [
@@ -34,10 +34,10 @@
       },
       {
         "name": "🇯🇵 日經 225",
-        "price": 60316.32,
-        "change": -299.07,
-        "percent": -0.49,
-        "rsi": "53.2",
+        "price": 60245.04,
+        "change": -370.35,
+        "percent": -0.61,
+        "rsi": "52.8",
         "trend": "震盪"
       },
       {
@@ -52,26 +52,26 @@
     "crypto": [
       {
         "name": "🟠 Bitcoin",
-        "price": 49216.72,
-        "change": 2217.93,
-        "percent": 4.72,
-        "rsi": "57.5",
+        "price": 49397.23,
+        "change": 209.73,
+        "percent": 0.43,
+        "rsi": "57.8",
         "trend": "📉 空頭"
       },
       {
         "name": "🔵 Ethereum",
-        "price": 1560.34,
-        "change": 36.23,
-        "percent": 2.38,
-        "rsi": "60.6",
+        "price": 1571.09,
+        "change": 11.09,
+        "percent": 0.71,
+        "rsi": "61.3",
         "trend": "📉 空頭"
       },
       {
         "name": "☀️ Solana",
-        "price": 61.19,
-        "change": 2.04,
-        "percent": 3.46,
-        "rsi": "58.9",
+        "price": 60.48,
+        "change": -0.78,
+        "percent": -1.27,
+        "rsi": "58.5",
         "trend": "📉 空頭"
       }
     ],
@@ -157,15 +157,15 @@
         "price": 106.06,
         "change": -0.31,
         "percent": -0.29,
-        "rsi": "62.4",
+        "rsi": "62.3",
         "trend": "📈 多頭"
       },
       {
         "name": "💴 USD/JPY",
-        "price": 161.87,
-        "change": 0.06,
-        "percent": 0.04,
-        "rsi": "65.2",
+        "price": 161.81,
+        "change": 0.2,
+        "percent": 0.12,
+        "rsi": "61.4",
         "trend": "-"
       }
     ],
@@ -188,10 +188,10 @@
       },
       {
         "name": "🏭 銅",
-        "price": 5.51,
-        "change": 0.1,
-        "percent": 1.89,
-        "rsi": "46.8",
+        "price": 5.45,
+        "change": 0.04,
+        "percent": 0.81,
+        "rsi": "43.4",
         "trend": "-"
       },
       {
