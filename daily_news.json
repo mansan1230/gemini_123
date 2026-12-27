@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-26 03:30",
+  "update_time": "2026-12-27 02:58",
   "crypto_fng": {
-    "value": "15",
+    "value": "16",
     "value_classification": "Extreme Fear",
-    "timestamp": "1798243200",
-    "time_until_update": "73767"
+    "timestamp": "1798329600",
+    "time_until_update": "75671"
   },
   "data": {
     "indices": [
@@ -52,26 +52,26 @@
     "crypto": [
       {
         "name": "🟠 Bitcoin",
-        "price": 49397.23,
-        "change": 209.73,
-        "percent": 0.43,
-        "rsi": "57.8",
+        "price": 49183.8,
+        "change": -672.33,
+        "percent": -1.35,
+        "rsi": "54.9",
         "trend": "📉 空頭"
       },
       {
         "name": "🔵 Ethereum",
-        "price": 1571.09,
-        "change": 11.09,
-        "percent": 0.71,
-        "rsi": "61.3",
+        "price": 1575.54,
+        "change": -12.28,
+        "percent": -0.77,
+        "rsi": "60.5",
         "trend": "📉 空頭"
       },
       {
         "name": "☀️ Solana",
-        "price": 60.48,
-        "change": -0.78,
-        "percent": -1.27,
-        "rsi": "58.5",
+        "price": 59.52,
+        "change": -1.84,
+        "percent": -3.0,
+        "rsi": "56.1",
         "trend": "📉 空頭"
       }
     ],
