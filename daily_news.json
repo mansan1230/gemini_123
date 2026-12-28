@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-27 02:58",
+  "update_time": "2026-12-28 03:32",
   "crypto_fng": {
-    "value": "16",
+    "value": "13",
     "value_classification": "Extreme Fear",
-    "timestamp": "1798329600",
-    "time_until_update": "75671"
+    "timestamp": "1798416000",
+    "time_until_update": "73671"
   },
   "data": {
     "indices": [
@@ -26,19 +26,19 @@
       },
       {
         "name": "🇭🇰 恒生指數",
-        "price": 22697.41,
-        "change": 103.92,
-        "percent": 0.46,
-        "rsi": "60.6",
+        "price": 22464.41,
+        "change": -233.0,
+        "percent": -1.03,
+        "rsi": "52.6",
         "trend": "📉 空頭"
       },
       {
         "name": "🇯🇵 日經 225",
-        "price": 60245.04,
-        "change": -370.35,
-        "percent": -0.61,
-        "rsi": "52.8",
-        "trend": "震盪"
+        "price": 60009.59,
+        "change": -235.45,
+        "percent": -0.39,
+        "rsi": "50.0",
+        "trend": "📉 空頭"
       },
       {
         "name": "🇪🇺 德國 DAX",
@@ -52,26 +52,26 @@
     "crypto": [
       {
         "name": "🟠 Bitcoin",
-        "price": 49183.8,
-        "change": -672.33,
-        "percent": -1.35,
-        "rsi": "54.9",
+        "price": 48525.58,
+        "change": -772.07,
+        "percent": -1.57,
+        "rsi": "52.8",
         "trend": "📉 空頭"
       },
       {
         "name": "🔵 Ethereum",
-        "price": 1575.54,
-        "change": -12.28,
-        "percent": -0.77,
-        "rsi": "60.5",
+        "price": 1560.46,
+        "change": -17.62,
+        "percent": -1.12,
+        "rsi": "58.1",
         "trend": "📉 空頭"
       },
       {
         "name": "☀️ Solana",
-        "price": 59.52,
-        "change": -1.84,
-        "percent": -3.0,
-        "rsi": "56.1",
+        "price": 59.21,
+        "change": -0.72,
+        "percent": -1.2,
+        "rsi": "54.4",
         "trend": "📉 空頭"
       }
     ],
@@ -112,26 +112,26 @@
     "futures": [
       {
         "name": "📈 標普期貨",
-        "price": 7494.25,
-        "change": 52.75,
-        "percent": 0.71,
-        "rsi": "58.1",
+        "price": 7469.75,
+        "change": -24.5,
+        "percent": -0.33,
+        "rsi": "60.7",
         "trend": "-"
       },
       {
         "name": "💻 納指期貨",
-        "price": 28272.5,
-        "change": 130.0,
-        "percent": 0.46,
-        "rsi": "61.4",
+        "price": 28090.75,
+        "change": -181.75,
+        "percent": -0.64,
+        "rsi": "64.3",
         "trend": "-"
       },
       {
         "name": "🛑 道指期貨",
-        "price": 50880.0,
-        "change": 396.0,
-        "percent": 0.78,
-        "rsi": "50.5",
+        "price": 50796.0,
+        "change": -84.0,
+        "percent": -0.17,
+        "rsi": "52.4",
         "trend": "-"
       }
     ],
@@ -154,44 +154,44 @@
       },
       {
         "name": "💵 美元指數",
-        "price": 106.06,
-        "change": -0.31,
-        "percent": -0.29,
-        "rsi": "62.3",
+        "price": 106.25,
+        "change": 0.19,
+        "percent": 0.18,
+        "rsi": "67.4",
         "trend": "📈 多頭"
       },
       {
         "name": "💴 USD/JPY",
-        "price": 161.81,
-        "change": 0.2,
-        "percent": 0.12,
-        "rsi": "61.4",
+        "price": 162.09,
+        "change": 0.28,
+        "percent": 0.18,
+        "rsi": "67.2",
         "trend": "-"
       }
     ],
     "commodities": [
       {
         "name": "🥇 黃金",
-        "price": 3646.7,
-        "change": 28.1,
-        "percent": 0.78,
-        "rsi": "37.4",
+        "price": 3604.3,
+        "change": -42.4,
+        "percent": -1.16,
+        "rsi": "34.5",
         "trend": "-"
       },
       {
         "name": "🛢️ 原油 (WTI)",
-        "price": 80.93,
-        "change": -0.36,
-        "percent": -0.44,
-        "rsi": "44.8",
+        "price": 80.66,
+        "change": -0.27,
+        "percent": -0.33,
+        "rsi": "47.7",
         "trend": "-"
       },
       {
         "name": "🏭 銅",
-        "price": 5.45,
-        "change": 0.04,
-        "percent": 0.81,
-        "rsi": "43.4",
+        "price": 5.47,
+        "change": 0.02,
+        "percent": 0.36,
+        "rsi": "50.3",
         "trend": "-"
       },
       {
